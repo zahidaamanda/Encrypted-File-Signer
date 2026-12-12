@@ -1,6 +1,6 @@
 # UAS Keamanan dan Integritas Data: Mengirim Dokumen Rahasia
 
-Repositori ini berisi implementasi proyek **UAS Keamanan dan Integritas Data (KID)** pada notebook [`UAS_KID_Notebook_ID.ipynb`](UAS_KID_Notebook_ID.ipynb), yang mencakup pengujian hash kriptografis, enkripsi simetris terautentikasi, tanda tangan digital, verifikator, paket dokumen terpadu, serta tantangan opsional (*blockchain* versi dokumen dan tanda tangan *post-quantum*).
+Repositori ini berisi implementasi proyek **UAS Keamanan dan Integritas Data (KID)** pada notebook [`Main Code.ipynb`](Main Code.ipynb), yang mencakup pengujian hash kriptografis, enkripsi simetris terautentikasi, tanda tangan digital, verifikator, paket dokumen terpadu, serta tantangan opsional (*blockchain* versi dokumen dan tanda tangan *post-quantum*).
 
 ## Identitas Kelompok
 
@@ -64,7 +64,7 @@ Repositori ini berisi implementasi proyek **UAS Keamanan dan Integritas Data (KI
 .
 ├── .gitignore
 ├── README.md
-├── UAS_KID_Notebook_ID.ipynb
+├── Main Code.ipynb
 └── uas_kid/
     ├── dokumen.pdf
     ├── dokumen.pdf.sig
@@ -101,10 +101,10 @@ Repositori ini berisi implementasi proyek **UAS Keamanan dan Integritas Data (KI
   - `pandas`
 
 ### Menjalankan di Lokal
-1. Buka `UAS_KID_Notebook_ID.ipynb` di Jupyter / VS Code (sel pertama akan menginstal `cryptography` dan `dilithium-py` secara otomatis melalui `%pip install -q cryptography dilithium-py`).
+1. Buka `Main Code.ipynb` di Jupyter / VS Code (sel pertama akan menginstal `cryptography` dan `dilithium-py` secara otomatis melalui `%pip install -q cryptography dilithium-py`).
 2. Jika ingin mengulang dari kondisi bersih agar `FILE_UJI` hanya berisi 3 file uji awal (`dokumen.pdf`, `nilai.csv`, `surat.txt`), hapus isi folder `uas_kid/` terlebih dahulu sebelum menjalankan seluruh sel secara berurutan dari atas ke bawah.
 
 ### Menjalankan di Google Colab
-1. Unggah atau buka `UAS_KID_Notebook_ID.ipynb` di Google Colab.
+1. Unggah atau buka `Main Code.ipynb` di Google Colab.
 2. Jalankan sel dari atas ke bawah secara berurutan; pada sel unggah PDF, unggah file PDF dokumen kelompok Anda.
 3. Unduh `kunci_publik_Kelompok_7.pem` dari sel **Bagian G** untuk diunggah ke repositori GitHub kelompok.
