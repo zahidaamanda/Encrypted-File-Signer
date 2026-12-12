@@ -1,0 +1,6 @@
+{
+  "nama_file": "surat.txt",
+  "urutan": "encrypt-then-sign",
+  "payload_enc_b64": "SRYrPvi1EAZSXHQdBB4g9gux+Ur+TLiY8H/wLscro0iW765QAwl9/ZlFRSdK3lLeBXWI6xcOUTiCVAaqaBliR501XVyYQ8+L7BU/IxTOB0DPoxUN3fjVjwgltN0c8fugSQQD3XNwBHttEs1zLCEI3yRjK6scyzRW0RVtFEZIhyu2P7BUOxvGORBPYDt3Nuk0WVunuBd2Fk/LKgdIRqig2C2OYii8fU2CpQcuw96fGwC8sp9XP2jNIO5CYCVEFsCDaD9M9yfeipyiAG4dFazrhBK1kxKCJjn0nWY4QEuIa45Nxy8=",
+  "sig_b64": "B/qsSkxpDSo/spNgXnDTJCwyIUfGq5zOBMrBxS+rqgqdagc/KTAxN34BiESwnGPZ9sCgsha8/nWp+y95QZ5hCg=="
+}
