@@ -1,0 +1,23 @@
+# Kunci privat dan file terenkripsi (sesuai Bagian G Notebook)
+kunci_privat.pem
+*.enc
+
+# Kunci privat OpenPGP (agar tidak ikut terunggah jika diekspor secara lokal)
+*private*.asc
+*privat*.asc
+*secret*.asc
+*secret*.gpg
+
+# Jupyter Notebook & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS & Editor
+.DS_Store
+Thumbs.db
